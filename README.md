@@ -7,6 +7,7 @@ SkillHub is a full-stack online learning platform that allows instructors to cre
 ## 🚀 Features
 
 ### 👨‍🏫 Instructor Module
+
 - Create, edit, and delete courses
 - Add lessons, assignments, quizzes, and exams
 - View enrolled students for each course
@@ -14,6 +15,7 @@ SkillHub is a full-stack online learning platform that allows instructors to cre
 - Track student progress and marks
 
 ### 👩‍🎓 Student Module
+
 - Register and manage profile
 - Browse and enroll in available courses
 - Watch course content (lessons, videos, notes)
@@ -21,6 +23,7 @@ SkillHub is a full-stack online learning platform that allows instructors to cre
 - View grades and learning progress
 
 ### 🛡️ Admin Module
+
 - Approve student profiles
 - Manage all users (students and instructors)
 - View and manage all courses

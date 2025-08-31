@@ -1,0 +1,189 @@
+.watch_container {
+    display: flex;
+    /* Use flexbox for layout */
+}
+
+aside {
+    width: 25%;
+    /* Sidebar width */
+    background-color: #2878EB;
+    /* Sidebar background color */
+    color: white;
+    /* Text color in sidebar */
+    padding: 20px;
+    /* Padding inside sidebar */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    /* Shadow for depth */
+    overflow-y: auto;
+    /* Allow scrolling if content overflows */
+}
+
+aside h2 {
+    margin-top: 0;
+    /* Remove top margin for heading */
+    font-size: 1.8em;
+    /* Larger font size for heading */
+    font-weight: 700;
+    /* Bold heading */
+    color: #ffffff;
+    /* White color for better visibility */
+    text-align: center;
+    /* Center the heading text */
+    padding: 10px 0;
+    /* Padding for spacing around the heading */
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    /* Bottom border for emphasis */
+}
+
+#topicList {
+    list-style-type: none;
+    /* Remove bullet points */
+    padding: 0;
+    /* Remove padding */
+    margin: 20px 0;
+    /* Margin for spacing */
+}
+
+#topicList li {
+    padding: 12px 15px;
+    /* Padding for list items */
+    cursor: pointer;
+    /* Pointer cursor on hover */
+    border-radius: 5px;
+    /* Rounded corners */
+    background-color: white;
+    /* White background for tabs */
+    margin-bottom: 10px;
+    /* Space between tabs */
+    color: #2878EB;
+    /* Text color for tabs */
+    transition: background-color 0.3s, transform 0.2s;
+    /* Smooth background transition and scaling effect */
+}
+
+#topicList li:hover {
+    background-color: #cce5ff;
+    /* Light blue background on hover for better visibility */
+    color: #2878EB;
+    /* Keep text color consistent */
+    transform: scale(1.02);
+    /* Slightly enlarge the item on hover */
+}
+
+#topicList li.active {
+    background-color: rgba(40, 120, 235, 0.4);
+    /* Highlight active topic */
+    font-weight: 600;
+    /* Bold active topic */
+}
+
+.content {
+    flex: 1;
+    /* Take remaining space */
+    padding: 20px;
+    /* Padding for content area */
+    display: none;
+    /* Hide all content by default */
+    background-color: white;
+    /* White background for content */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Shadow for depth */
+    border-radius: 5px;
+    /* Rounded corners for content area */
+}
+
+video {
+    width: 100%;
+    /* Full width for video */
+    height: auto;
+    /* Maintain aspect ratio */
+}
+
+.description {
+    margin-top: 15px;
+    /* Space between video and description */
+    font-size: 1.1em;
+    /* Slightly larger font size for description */
+    color: #333;
+    /* Darker text color for contrast */
+}
+
+@media (max-width: 992px) {
+
+    /* For tablets and small laptops */
+    .watch_container {
+        flex-direction: column;
+        /* Stack sidebar and content vertically */
+        height: auto;
+        /* Allow height to adjust */
+    }
+
+    aside {
+        width: 100%;
+        /* Full width for sidebar */
+        box-shadow: none;
+        /* Remove shadow for a cleaner look */
+    }
+
+    #topicList li {
+        padding: 10px;
+        /* Adjust padding for smaller screens */
+    }
+
+    .content {
+        padding: 15px;
+        /* Adjust padding for content area */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* For mobile devices */
+    aside {
+        padding: 15px;
+        /* Adjust padding for sidebar */
+    }
+
+    aside h2 {
+        font-size: 1.5em;
+        /* Smaller font size for heading */
+    }
+
+    #topicList li {
+        padding: 8px;
+        /* Further reduce padding for smaller screens */
+        font-size: 0.9em;
+        /* Smaller font size for tabs */
+    }
+
+    .content {
+        padding: 10px;
+        /* Further adjust padding for content area */
+    }
+
+    video {
+        width: 100%;
+        /* Ensure video is full width */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* For very small devices */
+    aside h2 {
+        font-size: 1.2em;
+        /* Smaller font size for heading */
+    }
+
+    #topicList li {
+        padding: 6px;
+        /* Further reduce padding for very small screens */
+        font-size: 0.8em;
+        /* Smaller font size for tabs */
+    }
+
+    .description {
+        font-size: 1em;
+        /* Adjust description font size */
+    }
+}

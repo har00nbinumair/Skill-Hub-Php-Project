@@ -1,0 +1,52 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+yarn.lock
+
+# Environment & config files
+.env
+.env.local
+.env.*.local
+*.env
+*.ini
+*.json
+
+# Cache & logs
+*.log
+tmp/
+cache/
+storage/
+logs/
+
+# Compiled files
+*.class
+*.o
+*.pyc
+
+# Uploads / user files (optional — remove if you want them in repo)
+uploads/
+public/uploads/
+storage/app/public/
+
+# Database backups
+*.sql
+*.sqlite
+*.db
+
+# PHP Specific
+/vendor/
+.phpunit.result.cache
+
+# Laravel / PHP frameworks (if using)
+bootstrap/cache/
+.env.*
+/storage/*.key
+/public/storage
